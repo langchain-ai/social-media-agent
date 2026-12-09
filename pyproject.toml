@@ -36,9 +36,8 @@ constraint-dependencies = [
     "cryptography>=46.0.5",
     "opentelemetry-api>=1.45.2",
 ]
-# CVE-2026-69247, CVE-2026-69249: langgraph-api pins Intel Macs to cryptography<49 (no Intel macOS
-# wheels from 49 on). Override it so every platform gets the fix; Intel Macs build from the sdist.
-# Remove once langgraph-api requires cryptography>=50 everywhere.
+# CVE-2026-69247, CVE-2026-69249: langgraph-api still pins Intel Macs to cryptography<49.
+# We don't support Intel macOS, so force the patched release on every platform.
 override-dependencies = [
     "cryptography>=50.0.0",
 ]

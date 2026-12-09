@@ -81,8 +81,8 @@
     "**/js-yaml": "^4.3.1",
     "**/glob": "14.0.6",
     "**/snoowrap/ws": "5.2.8",
-    "**/glob/minimatch": "11.0.9",
-    "**/test-exclude/minimatch": "11.0.9"
+    "**/glob/minimatch": "11.0.10",
+    "**/test-exclude/minimatch": "11.0.10"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
